@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "965904290538",
+    "project_id": "lockedin-ae204",
+    "storage_bucket": "lockedin-ae204.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:965904290538:android:5e13d7676a2accaaa33d93",
+        "android_client_info": {
+          "package_name": "com.example.lockedin"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDFjQzvveTm2ns_9N7zSfzz6h82Q1pMtBw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
